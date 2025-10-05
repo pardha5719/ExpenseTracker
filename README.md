@@ -25,9 +25,9 @@ ExpenseTracker/
  How to Run
 ********************
 - Download gson-2.10.1.jar and place it in a lib/ folder.
-- Compile the project
+- Compile the project with: 
   javac -cp "lib/gson-2.10.1.jar" *.java
-- Run
+- Run the class file with: 
   java -cp ".;lib/gson-2.10.1.jar" Main
 
  Usage
